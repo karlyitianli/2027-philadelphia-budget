@@ -9,6 +9,8 @@
   --font-display: "Montserrat", "Open Sans", system-ui, sans-serif;
   --color-navy: #16457c;
   --color-covblue: #2176d2;
+  /* Buttons (Karl, Dec 27): deep blue #0f4d90 for filled controls. */
+  --color-covblue-dark: #0f4d90;
   --color-covgreen: #58c04d;
   /* Text-only green: #58c04d on white is 2.2:1, under the 4.5:1
      floor (WCAG 1.4.3). #2e7d32 is the closest shade that passes.

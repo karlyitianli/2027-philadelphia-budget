@@ -4,6 +4,7 @@ import { ArrowUpRight, X } from "lucide-react";
 import { PDF_URL } from "@/data/budget";
 import type { Question } from "@/data/budget";
 import { QuestionPanel } from "@/components/QuestionSidebar";
+import cityLogo from "@/assets/city-of-philadelphia-logo.png";
 
 // Inline nav links carry the Menu button's hover treatment (Karl, Dec 15):
 // rounded pill, bg-page fill, navy text on hover.
@@ -114,7 +115,7 @@ export default function SiteHeader({
               href={PDF_URL}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex cursor-pointer items-center gap-1 rounded-lg px-3 py-2 text-sm font-semibold text-slate-500 transition-colors hover:bg-page hover:text-navy"
+              className="inline-flex cursor-pointer items-center gap-1 rounded-lg bg-covblue-dark px-3.5 py-2 text-sm font-semibold text-white transition-colors hover:bg-navy"
             >
               Budget report
               <ArrowUpRight className="h-4 w-4" />
@@ -133,6 +134,11 @@ export default function SiteHeader({
           >
             Menu
           </button>
+          <img
+            src={cityLogo}
+            alt="City of Philadelphia"
+            className="ml-1 hidden h-8 w-auto md:block lg:h-9"
+          />
         </div>
       </div>
 
