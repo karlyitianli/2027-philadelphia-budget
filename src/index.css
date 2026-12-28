@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+/* Open Sans and Montserrat are the City of Philadelphia's web type (city
+   patterns design system: body Open Sans, headings Montserrat 400/700).
+   Brand tokens from the same system: Ben Franklin Blue is the primary,
+   Bell Yellow the secondary. Fallbacks are the declared system stacks. */
+@theme {
+  --font-sans: "Open Sans", "Helvetica Neue", Helvetica, system-ui, sans-serif;
+  --font-display: "Montserrat", "Open Sans", system-ui, sans-serif;
+  --color-navy: #16457c;
+  --color-covblue: #2176d2;
+  --color-covgreen: #58c04d;
+  /* Text-only green: #58c04d on white is 2.2:1, under the 4.5:1
+     floor (WCAG 1.4.3). #2e7d32 is the closest shade that passes.
+     Bright covgreen stays for non-text fills (bars, chevrons, checks). */
+  --color-covgreen-text: #2e7d32;
+  --color-covorange: #f99300;
+  --color-covorange-text: #b25e00;
+  --color-bellyellow: #f2c612;
+  --color-page: #f4f7fa;
+}
+
+:root {
+  color-scheme: light;
+  --radius: 0.75rem;
+  --background: #f4f7fa;
+  --foreground: #1f2937;
+  --card: #ffffff;
+  --card-foreground: #1f2937;
+  --popover: #ffffff;
+  --popover-foreground: #1f2937;
+  --primary: #2176d2;
+  --primary-foreground: #ffffff;
+  --secondary: #eef2f7;
+  --secondary-foreground: #16457c;
+  --muted: #eef2f7;
+  --muted-foreground: #52606d;
+  --accent: #eaf3fb;
+  --accent-foreground: #16457c;
+  --destructive: #b3261e;
+  --border: #e2e8f0;
+  --input: #e2e8f0;
+  --ring: #2176d2;
+  --chart-1: #16457c;
+  --chart-2: #2176d2;
+  --chart-3: #58c04d;
+  --chart-4: #7aa6c2;
+  --chart-5: #9db2c8;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background text-foreground font-sans antialiased;
+}
+
+/* Karl (Dec 16): hide the native scrollbar on horizontally scrollable rows
+   (the category tab pills under the below-lg search). The row still scrolls
+   by touch, trackpad and drag; the scrollbar just stops rendering. */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
