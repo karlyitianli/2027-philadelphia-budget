@@ -1,4 +1,10 @@
-# ## Dec 27, 2026 (evening) - City logo, deep-blue buttons, orange accent
+# ## Dec## Dec 27, 2026 (evening) - City logo, deep-blue buttons, orange accent
+
+- Karl moved the official City of Philadelphia lockup (yellow bell + wordmark, from the Open Budget assets) to the top LEFT of the header, replacing the blue "P" mark; removed the top-right copy.
+- New token `--color-covblue-dark: #0f4d90` (Karl). The "Budget report" nav link is the site's filled button in this deep blue (hover deepens to navy).
+- Orange `#f99300` (Karl) now has a home: the Questions count badge in the sidebar (`bg-covorange`, navy text).
+
+ 27, 2026 (evening) - City logo, deep-blue buttons, orange accent
 
 - Added the official City of Philadelphia lockup (yellow bell + wordmark, from the Open Budget assets) at the top right of the header; hidden below md so the mobile header stays clean.
 - New token `--color-covblue-dark: #0f4d90` (Karl). The "Budget report" nav link is now the site's filled button in this deep blue (hover deepens to navy).

@@ -95,9 +95,11 @@ export default function SiteHeader({
     <header className="sticky top-0 z-30 border-b border-slate-200 bg-white">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:h-20 sm:px-6">
         <Link to="/" className="flex items-center gap-3 sm:gap-4">
-          <div className="flex h-9 w-9 items-center justify-center rounded-md bg-covblue font-display text-lg font-extrabold text-white sm:h-10 sm:w-10">
-            P
-          </div>
+          <img
+            src={cityLogo}
+            alt="City of Philadelphia"
+            className="h-7 w-auto sm:h-9"
+          />
           <div className="h-8 w-px shrink-0 bg-slate-200 sm:h-10" />
           <div className="text-sm font-bold leading-tight text-covgreen-text sm:text-lg">
             FY 2027 Budget Explorer
@@ -134,11 +136,6 @@ export default function SiteHeader({
           >
             Menu
           </button>
-          <img
-            src={cityLogo}
-            alt="City of Philadelphia"
-            className="ml-1 hidden h-8 w-auto md:block lg:h-9"
-          />
         </div>
       </div>
 
